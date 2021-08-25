@@ -12,7 +12,7 @@ We will be using the 4 channel 2 input variants. Meaning that every IC holds 4 l
 
 All IC's have the same pinout:
 
-![DIP14 package](https://toshiba.semicon-storage.com/shared/pkgimage/Logic_Package_Dim_DIP14.gif)
+![DIP14 package](https://www.angelfire.com/planet/funwithtransistors/images/App_C_FIG-2.gif)
 
 
 * Pin 1: GATE 1, INPUT X
@@ -29,7 +29,7 @@ All IC's have the same pinout:
 * Pin 11: GATE 4, OUTPUT Z
 * Pin 12: GATE 4, INPUT Y
 * Pin 13: GATE 4, INPUT X
-* Pin 14: VDD (+6v)
+* Pin 14: VDD (+5v)
 
 
 
