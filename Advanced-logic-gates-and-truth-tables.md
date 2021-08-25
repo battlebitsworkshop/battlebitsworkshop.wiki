@@ -2,6 +2,22 @@
 
 The Battle Bits pcb is designed in such a way that it will work with most other logic gates as well. The following logic gates are also compatible:
 
+## SN74HCT02N:
+
+NOR gate
+
+![](https://www.circuitstoday.com/wp-content/uploads/2010/04/2-Input-NOR-Gate-Truth-Table.jpg)
+
+[SN74HCT02N Datasheet](https://www.ti.com/lit/ds/symlink/sn74hct02.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1615716208545)
+
+## SN74HCT00N
+
+NAND gate
+
+![](https://www.circuitstoday.com/wp-content/uploads/2010/04/2-Input-NAND-Gate-Truth-Table.jpg)
+
+[SN74HCT00N Datasheet](https://www.ti.com/lit/ds/symlink/sn74hct00.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1615716252287)
+
 
 ## CD4070BE:
 
