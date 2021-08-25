@@ -9,11 +9,9 @@ During this workshop we will work with logic gate ic's. The logic gates we will 
 * 3 channel 3 input gates
 * 2 channel 4 input gates
 
-During this workshop we will be working with the 6 channel not gates and the 4 channel 2 input variants. Meaning that every IC (**except for the 6 channel not gate**) holds 4 logic gates, each with 2 inputs and one output.
+During this workshop we will be working with the 6 channel NOT gates and the 4 channel AND and OR gates. 
 
-
-
-
+## 4 channel AND and OR -gates pinout!
 
 ![DIP14 package](https://www.angelfire.com/planet/funwithtransistors/images/App_C_FIG-2.gif)
 
@@ -32,36 +30,11 @@ During this workshop we will be working with the 6 channel not gates and the 4 c
 * Pin 11: GATE 4, INPUT X
 * Pin 12: GATE 4, INPUT Y
 * Pin 13: GATE 4, OUTPUT Z
-* Pin 14: VDD (+6v)
-
-
-## NOR GATE PINOUT!!!
-
-![DIP14 package](https://toshiba.semicon-storage.com/shared/pkgimage/Logic_Package_Dim_DIP14.gif)
-
-
-* Pin 1: GATE 1, OUTPUT Z
-* Pin 2: GATE 1, INPUT X
-* Pin 3: GATE 1, INPUT Y
-* Pin 4: GATE 2, OUTPUT Z
-* Pin 5: GATE 2, INPUT X
-* Pin 6: GATE 2, INPUT Y
-* Pin 7: VSS (ground)
-
-* Pin 8: GATE 3, OUTPUT Z
-* Pin 9: GATE 3, INPUT X
-* Pin 10: GATE 3, INPUT Y
-* Pin 11: GATE 4, OUTPUT Z
-* Pin 12: GATE 4, INPUT X
-* Pin 13: GATE 4, INPUT Y
-* Pin 14: VDD (+6v)
-
-
-
+* Pin 14: VDD (+5v)
 
 ## 6 channel NOT-gates pinout!
 
-![DIP14 package](https://toshiba.semicon-storage.com/shared/pkgimage/Logic_Package_Dim_DIP14.gif)
+![DIP14 package](https://www.angelfire.com/planet/funwithtransistors/images/App_C_FIG-2.gif)
 
 
 * Pin 1: GATE 1, INPUT X
@@ -78,7 +51,7 @@ During this workshop we will be working with the 6 channel not gates and the 4 c
 * Pin 11: GATE 5, INPUT X
 * Pin 12: GATE 6, OUTPUT Z
 * Pin 13: GATE 6, INPUT X
-* Pin 14: VDD (+6v)
+* Pin 14: VDD (+5v)
 
 
 
@@ -93,22 +66,6 @@ OR gate
 ![](https://www.circuitstoday.com/wp-content/uploads/2010/04/2-Input-OR-Gate-Truth-Table.jpg)
 
 [SN74HCT08N datasheet](https://www.ti.com/lit/ds/scls064e/scls064e.pdf)
-
-## SN74HCT02N:
-
-NOR gate
-
-![](https://www.circuitstoday.com/wp-content/uploads/2010/04/2-Input-NOR-Gate-Truth-Table.jpg)
-
-[SN74HCT02N Datasheet](https://www.ti.com/lit/ds/symlink/sn74hct02.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1615716208545)
-
-## SN74HCT00N
-
-NAND gate
-
-![](https://www.circuitstoday.com/wp-content/uploads/2010/04/2-Input-NAND-Gate-Truth-Table.jpg)
-
-[SN74HCT00N Datasheet](https://www.ti.com/lit/ds/symlink/sn74hct00.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1615716252287)
 
 ## SN74HCT08N
 
