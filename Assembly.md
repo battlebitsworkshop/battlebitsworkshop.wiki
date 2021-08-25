@@ -33,7 +33,7 @@
 * 9 x m3 hex nuts 
 * 4 x m3 10 mm bolts
 * 1 x m3 18 mm bolt
-* 8 x LDR ( light-dependent resistor) 
+* 8 x LDR ( Light Dependent Resistor) 
 * 2 x 50mm o-ring
 * 2 x Wheels 
 * 1 x Battle Bit PCB 
@@ -45,7 +45,7 @@
 
 **Tools Needed:**
 
-* Soldering iron and wet sponge to clean soldering iron
+* Soldering iron and a damp sponge to clean soldering iron
 * Soldering tin
 * Set of small screwdrivers
 * Couple of pliers
@@ -55,6 +55,8 @@
 **Tools you can get from Jelle and Ibo**
 * IC extractor 
 * 9V Battery
+* Jumper wires
+* Different logic gates (see "Advanced logic gates" )
 
 <!-- Afbeelding van de tools -->
 <!-- IMG_0029 -->
@@ -66,37 +68,37 @@
 
 ##  Step-by-step guide: 
 
-This is a detailed manual for assembling the BattleBit. If there is any question, feel free to ask Ibo or Jelle!
+This is a detailed manual for assembling the Battle Bit. If something is unclear, feel free to ask Ibo or Jelle!
 
-### 1. Soldering the Light Dependant Resistors (LDRs / Photoresistor)
+### 1. Soldering the Light Dependant Resistors (LDRs / Photoresistors)
 
 Materials:
   * Battle Bit PCB
-  * 8 x LDR
+  * 8 x LDRs
 <!-- IMG_0031 -->
 
 ![](images/selected/IMG_0031.JPG)
 
 Steps:
-* Bend the legs of four of the ldrs. LDRs don't have a polarity so it doesn't matter which way you bend them.
+* Bend the legs of four of the LDRs. LDRs don't have a polarity so it doesn't matter which way you bend them.
 ![](images/selected/IMG_0035.JPG)
 * Place the LDRs in de following way:
 <!-- ![](images/selected/20210824_113542.jpg) -->
 <!-- deze foto bewerken -->
 ![](images/selected/20210824_113131.jpg)
 ![](images/selected/20210824_113717.jpg)
-* Solder 1 of the legs of all the LDRS
+* Solder one of the legs of each LDR
 ![](images/selected/20210824_112047.jpg)
 * Check if the LDRs are laying flat on the pcb
 * Solder the other legs
 ![](images/selected/20210824_112128.jpg) 
 ![](images/selected/20210824_112518.jpg)
-* Trim the legs of the LDRS
+* Trim the legs of the LDRs
 ![](images/selected/20210824_112303.jpg)
 
 ---
 
-### Soldering the 8 warm white LEDs
+### Soldering the eight warm white Light Emitting Diodes (LEDs)
 
 LEDs have a polarity. Make sure that the anode (positive, longest pin) and the cathode (negative, shortest pin) are correct!
 
@@ -112,9 +114,9 @@ Steps:
   * Place the LEDs on the PCB as shown on the picture. **Make sure the polarity is correct!** 
 ![](images/selected/20210824_114742.jpg)
 ![](images/selected/20210824_114829.jpg)
-  * Solder 1 pin of each LED
+  * Solder one pin of each LED
 ![](images/selected/20210824_114958.jpg)
-  * Check if the LEDs are laying flat on the PCB & solder the rest of the pins
+  * Check if the LEDs are laying flat on the PCB and solder the rest of the pins
 ![](images/selected/20210824_115007.jpg)
   * Trim the legs of the soldered LEDs
 ![](images/selected/20210824_115208.jpg) 
@@ -129,13 +131,13 @@ The sockets will be used to mount the logic gates of the vehicle.
 
 Materials:
   * Battle Bit PCB
-  * 2 x Dip-14 socket
+  * 2 x DIP-14 socket
 
 ![](images/selected/20210824_115433.jpg)
 
 Steps:
   
-  * Place the sockets as follow on the PCB. **Make sure the notch of the socket is facing forwards**
+  * Place the sockets on the PCB. **Make sure the notch of the socket is facing forwards**
 ![](images/selected/20210824_1154522.jpg)
   * Solder two diagonal pins of the sockets (E.G. pin 1 and 8)
 ![](images/selected/20210824_115726.jpg)
@@ -147,11 +149,10 @@ Steps:
 
 ---
 ### Soldering the pin headers
-The pin headers are there to let interact with the robots. 
 
 Materials:
   * Battle Bit PCB
-  * 15 x 6 pin female Headers
+  * 15 x 6 pin female headers
 ![](images/selected/20210824_120317.jpg)
 
 Steps:
@@ -159,7 +160,7 @@ Steps:
 ![](images/selected/20210824_120440.jpg)
   * Flip the PCB upside down help of something flat:
 ![](images/selected/20210824_121017.jpg)
-  * Solder one pin per header
+  * Solder one pin of each header
 ![](images/selected/20210824_121101.jpg)
   * Check if all headers are perpendicular to the pcb
 ![](images/selected/20210824_121300.jpg)
@@ -174,7 +175,6 @@ Your board should now look like:
 ---
 
 ###  Soldering On/Off switch
-Main switch to turn on and of the BattleBit
 
 Materials:
   * Battle Bit PCB
@@ -183,17 +183,16 @@ Materials:
 ![](images/selected/20210824_121807.jpg)
 
 Steps:
-  1. Place on/off switch: 
+  1. Place the switch: 
 ![](images/selected/20210824_121823.jpg)
 ![](images/selected/20210824_121835.jpg)
 
-  1. Solder the pins on the board.
+  1. Solder the pins on the board
 ![](images/selected/20210824_121900.jpg)
 
 ---
 
 ### 9v battery connector
-The 9v Battery is the power source of the BattleBit
 
 Materials:
   * Battle Bit PCB
@@ -208,11 +207,11 @@ Steps:
 ![](images/selected/20210824_122232.jpg)
   * Strip the ends of both wires
 ![](images/selected/20210824_122300.jpg)
-  * Apply a little bit of soldering tin on the exposed ends
+  * Apply a little bit of soldering tin on the exposed ends (this process is called tinning)
 ![](images/selected/20210824_122321.jpg)
-  * Push the exposed end through the rights holes on the PCB (indicated by 'red wire' and 'black wire' label)
+  * Push the exposed ends through the holes on the PCB (indicated by 'red wire' and 'black wire' label)
 ![](images/selected/20210824_122421.jpg)
-  * Solder them to the PCB
+  * Solder the wires to the PCB
 ![](images/selected/20210824_122443.jpg)
 
 Your board should now look like this
@@ -222,9 +221,8 @@ Your board should now look like this
 ---
 
 ### Placing the logic gates
-The logic gates are the brains of the Battle Bits
 
-The pins of the logic gates are not at 90 degrees, so we have to bend them a little bit.
+The pins of the logic gates are not at 90 degrees, so we have to bend them a little bit
 ![](images/selected/20210824_123236.jpg)
 
 Materials:
@@ -257,7 +255,7 @@ Steps:
 ![](images/selected/20210824_123536.jpg)
   * You can now flick the on/off switch to "1"
 ![](images/selected/20210824_123621.jpg)
-  * If everything is working properly, depending on your logic gates either all of half of the small LEDS should light up:
+  * If everything is working properly, depending on your logic gates either all or half of the small LEDS should light up:
 ![](images/selected/20210824_123642.jpg)
 
 ***
