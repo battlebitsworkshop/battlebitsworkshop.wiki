@@ -12,9 +12,8 @@ During this workshop we will work with logic gate ic's. The logic gates we will 
 During this workshop we will be working with the 6 channel not gates and the 4 channel 2 input variants. Meaning that every IC (**except for the 6 channel not gate**) holds 4 logic gates, each with 2 inputs and one output.
 
 
-## 4 channel 2 input gates pinout **ATTENTION!!! THE NOR GATE HAS A DIFFERENT PINOUT!!**!
 
-![DIP14 package](https://toshiba.semicon-storage.com/shared/pkgimage/Logic_Package_Dim_DIP14.gif)
+![DIP14 package](https://www.angelfire.com/planet/funwithtransistors/images/App_C_FIG-2.gif)
 
 
 * Pin 1: GATE 1, INPUT X
