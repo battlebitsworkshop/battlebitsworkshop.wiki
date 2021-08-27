@@ -6,8 +6,6 @@
     - [Assemble wheelbase to circuitboard](#assemble-wheelbase-to-circuitboard)
 - [🥳](#)
 
-
-
 ### Preperation of Wheel Base
 
 Materials:
@@ -39,13 +37,13 @@ Materials:
 
 Steps:
   * Take the white wire and cut in to four equal pieces:
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124223.jpg)
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124302.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124223.jpg?v1)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124302.jpg?v2)
   * Use pliers to strip 2 mm of the wires and solder them as shown:
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/strip-tang.gif)
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124408.jpg)
   * Put a little bit of tin on the end of each wire:
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124440.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124440.jpg?v1)
 
   * Solder to the motors as shown (wire closest to the edge at the bottom)
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130035.jpg)
@@ -69,7 +67,7 @@ Steps:
 
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130327.jpg)
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130359.jpg)
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130603.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130603.jpg?v5)
 
 
 ### Assemble wheels and attach to wheelbase
@@ -82,7 +80,7 @@ Materials:
 Steps:
 
   * Push the wheels on to the motor shafts
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123808.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123808.jpg?v1)
 
   * The wheels have a top and a bottom side
 
@@ -138,5 +136,3 @@ Steps:
 
 
 
-
-# 🥳
