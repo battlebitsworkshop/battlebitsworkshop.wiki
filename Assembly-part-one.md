@@ -1,3 +1,23 @@
+# BattleBitsWorkshop wiki!
+
+- [BattleBitsWorkshop wiki!](#battlebitsworkshop-wiki)
+    - [Contents of the package & tools needed](#contents-of-the-package--tools-needed)
+  - [Step-by-step guide:](#step-by-step-guide)
+    - [1. Soldering the Light Dependant Resistors (LDRs / Photoresistors)](#1-soldering-the-light-dependant-resistors-ldrs--photoresistors)
+    - [Soldering the eight warm white Light Emitting Diodes (LEDs)](#soldering-the-eight-warm-white-light-emitting-diodes-leds)
+    - [Soldering Dip-14 sockets](#soldering-dip-14-sockets)
+    - [Soldering the pin headers](#soldering-the-pin-headers)
+    - [Soldering On/Off switch](#soldering-onoff-switch)
+    - [9v battery connector](#9v-battery-connector)
+    - [Placing the logic gates](#placing-the-logic-gates)
+    - [First time powering the circuit](#first-time-powering-the-circuit)
+    - [Preperation of Wheel Base](#preperation-of-wheel-base)
+    - [Preparation of motors](#preparation-of-motors)
+    - [Attach motors to wheelbase](#attach-motors-to-wheelbase)
+    - [Assemble wheels and attach to wheelbase](#assemble-wheels-and-attach-to-wheelbase)
+    - [Assemble wheelbase to circuitboard](#assemble-wheelbase-to-circuitboard)
+- [🥳](#)
+
 ### Contents of the package & tools needed
 
 **Your kit should contain the following items:** 
