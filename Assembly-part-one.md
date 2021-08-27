@@ -154,7 +154,7 @@ Materials:
 
 Steps:
   * Place all 15 headers
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_120440.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/boardwitharrows.jpg)
   * Flip the PCB upside down help of something flat:
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121017.jpg?v1)
   * Solder one pin of each header
