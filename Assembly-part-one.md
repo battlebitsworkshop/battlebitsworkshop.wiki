@@ -37,7 +37,7 @@
 
 <!-- Afbeelding van de onderdelen -->
 <!-- IMG_0024 -->
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/IMG_0024.jpg?v=1)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/IMG_0024.jpg?v1)
 
 **Tools Needed:**
 
