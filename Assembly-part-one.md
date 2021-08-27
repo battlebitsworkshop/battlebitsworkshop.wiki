@@ -37,8 +37,7 @@
 
 <!-- Afbeelding van de onderdelen -->
 <!-- IMG_0024 -->
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/IMG_0024.jpg?v1)
-
+![kit](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/IMG_0024.jpg?v1)
 **Tools Needed:**
 
 * Soldering iron and a damp sponge to clean soldering iron
