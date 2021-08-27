@@ -1,42 +1,29 @@
-# BattleBitsWorkshop wiki!
-
-- [BattleBitsWorkshop wiki!](#battlebitsworkshop-wiki)
-    - [Contents of the package & tools needed](#contents-of-the-package--tools-needed)
-  - [Step-by-step guide:](#step-by-step-guide)
-    - [1. Soldering the Light Dependant Resistors (LDRs / Photoresistors)](#1-soldering-the-light-dependant-resistors-ldrs--photoresistors)
-    - [Soldering the eight warm white Light Emitting Diodes (LEDs)](#soldering-the-eight-warm-white-light-emitting-diodes-leds)
-    - [Soldering Dip-14 sockets](#soldering-dip-14-sockets)
-    - [Soldering the pin headers](#soldering-the-pin-headers)
-    - [Soldering On/Off switch](#soldering-onoff-switch)
-    - [9v battery connector](#9v-battery-connector)
-    - [Placing the logic gates](#placing-the-logic-gates)
-    - [First time powering the circuit](#first-time-powering-the-circuit)
-
 ### Contents of the package & tools needed
 
 **Your kit should contain the following items:** 
 
-* 15 x 6 pin female Headers
-* 1 x White wire
-* [ 2 x Yellow Gear Motors](https://media.digikey.com/pdf/Data%20Sheets/Seeed%20Technology/114090050_Web.pdf)
-* 1 x Wheel base 
-* 2 x Dip-14 socket
-* 8 x 5mm warm white LED 
-* 1 x 9v battery connector
-* 1 x On/Off switch
-* 4 x m3 30 mm bolts
-* 9 x m3 hex nuts 
-* 4 x m3 10 mm bolts
-* 1 x m3 18 mm bolt
-* 8 x LDR ( Light Dependent Resistor) 
-* 2 x 50mm o-ring
-* 2 x Wheels 
-* 1 x Battle Bit PCB 
-* 3 x Logic gates (AND, OR, NOT)
+1. 2 x Wheels 
+2. 1 x Wheel base 
+3. 1 x White wire
+4.  2 x 50mm o-ring
+5.  1 x Battle Bit PCB 
+6.  1 x 9V Battery
+7.  3 x Logic gates (AND, OR, NOT)
+8.  2 x Dip-14 socket
+9.  8 x 5mm warm white LED 
+10. 8 x LDR ( Light Dependent Resistor) 
+11. 4 x m3 30 mm bolts
+12. 4 x m3 10 mm bolts
+13. 1 x m3 18 mm bolt
+14. 9 x m3 hex nuts 
+15. 15 x 6 pin female Headers
+16. [ 2 x Yellow Gear Motors](https://media.digikey.com/pdf/Data%20Sheets/Seeed%20Technology/114090050_Web.pdf)
+17. 1 x On/Off switch
+18. 1 x 9v battery connector
 
 <!-- Afbeelding van de onderdelen -->
 <!-- IMG_0024 -->
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/IMG_0024.JPG)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/IMG_0024.jpg)
 
 **Tools Needed:**
 
@@ -56,7 +43,7 @@
 <!-- Afbeelding van de tools -->
 <!-- IMG_0029 -->
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/IMG_0029.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/IMG_0029.JPG)
 
 
 ***
