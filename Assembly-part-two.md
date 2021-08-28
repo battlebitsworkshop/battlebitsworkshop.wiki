@@ -6,7 +6,7 @@
     - [Assemble Wheel Base to PCB](#assemble-Wheel-Base-to-the-PCB)
 - [🥳](#)
 
-### Preparation of Wheel Base
+### Preparation of the Wheel Base
 
 **Materials:**
 
@@ -29,7 +29,7 @@
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_125319.jpg)
 
 ---
-### Preparation of motors
+### Preparation of the motors
 
 **Materials:**
 
