@@ -165,6 +165,7 @@ In order the place the logic gates we need to install the ic sockets first. Diff
 **Materials:**
   * Battle Bit PCB
   * 15 x 6 pin female headers
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_120317.jpg?v1)
 
 **Steps:**
@@ -184,7 +185,6 @@ In order the place the logic gates we need to install the ic sockets first. Diff
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121324.jpg?v1)
 
-
   * 6: Now the board should look like this:
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121708.jpg?v3)
@@ -193,13 +193,13 @@ In order the place the logic gates we need to install the ic sockets first. Diff
 
 ###  Soldering On/Off switch
 
-Materials:
+**Materials:**
   * Battle Bit PCB
   * 1 x On/Off switch
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121807.jpg?v2)
 
-Steps:
+**Steps:**
   1. Place the switch: 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121823.jpg?v1)
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121835.jpg?v1)
