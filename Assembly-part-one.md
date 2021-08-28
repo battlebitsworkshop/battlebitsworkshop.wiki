@@ -76,7 +76,7 @@ Materials:
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/ldrandboard.jpg?v1)
 
-Steps:
+#Steps:
 * Bend the legs of four of the LDRs. LDRs don't have a polarity so it doesn't matter which way you bend them.
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/ldr.jpg?v1)
