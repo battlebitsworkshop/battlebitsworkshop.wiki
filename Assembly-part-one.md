@@ -102,7 +102,7 @@ A Light Depentent Resistor is a kind of variable resistor. The resistance of thi
 
 ### Soldering the eight warm white Light Emitting Diodes (LEDs)
 
-LEDs have a polarity. Make sure that the anode (positive, longest pin) and the cathode (negative, shortest pin) are correct!
+Light Emitting Diodes are a type of diode that emit light when a current is passed through the device. In contrast to incandescent light sources the resistance of a LED **decreased** when the temperature **increases**. To use a LED we either need to use a constant current source or we need to place a resistor in series with the LED.
 
 Materials:
   * Battle Bit PCB
