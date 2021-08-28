@@ -107,40 +107,41 @@
 
   * 1 x Wheel Base
   * 1 x Battle Bit PCB
+  * 4 x 10mm bolt
+
 
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130824.jpg)
 
 **Steps:**
 
-  * 1: Use the switch to turn of the PCB and detach the 9V battery
+  * 1: Use the switch to turn off the PCB and detach the 9V battery
 
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130901.jpg)
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130837.jpg)
   * 2: Align the nuts with the holes on the PCB as shown:
 
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130918.jpg)
-  * 3: Attach with bolts
+  * 3: Use four 10mm bolts to screw the PCB to the Wheel Base
 
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130933.jpg)  
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131059.jpg)
+  * 4: Put the ends of the white wires in the corresponding holes of the PCB
 
-  * Put the white wires in the PCB as shown below:
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131308.jpg)
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131325.jpg)
-  * Solder wires in to place
+  * 5: Solder the white wires to the PCB
+
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131344.jpg)
-  * If nessecary, cut of ends:
+  * 6: Trim the ends of the wires down
+
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131406.jpg)
 
-  * Attach the bolt that holds the pen in place:
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131454.jpg)
-
-  * Connect the 9V Battery and put it in the battery holder
+  * 7: Connect the 9V battery and put it in the battery holder
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131526.jpg)
 
-  * Last step is to put the pen in to place:
+  * 8: Place a marker of pen in the hole and screw in the 18mm bolt to hold it in place
+
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131616(0).jpg)
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131630.jpg)
-
-
+---
 
