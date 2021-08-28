@@ -77,21 +77,21 @@ This is a detailed manual for assembling the Battle Bit. If something is unclear
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/ldrandboard.jpg?v1)
 
 **Steps:**
-* Bend the legs of four of the LDRs. LDRs don't have a polarity so it doesn't matter which way you bend them.
+* 1: Bend the legs of four of the LDRs. LDRs don't have a polarity so it doesn't matter which way you bend them.
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/ldr.jpg?v1)
-* Place the LDRs in de following way:
+* 2:  Place the LDRs in de following way:
 <!-- ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_113542.jpg?v1) -->
 <!-- deze foto bewerken -->
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_113131.jpg?v1)
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_113717.jpg?v1)
-* Solder one of the legs of each LDR
+* 3: Solder one of the legs of each LDR
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_112047.jpg?v1)
-* Check if the LDRs are laying flat on the pcb
-* Solder the other legs
+* 4: Check if the LDRs are laying flat on the pcb
+* 5: Solder the other legs
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_112128.jpg?v1) 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_112518.jpg?v2)
-* Trim the legs of the LDRs
+* 6: Trim the legs of the LDRs
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_112303.jpg?v1)
 
 ---
