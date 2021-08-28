@@ -133,25 +133,29 @@ Light Emitting Diodes are a type of diode that emit light when a current is pass
 
 ---
 
-### Soldering Dip-14 sockets
-The sockets will be used to mount the logic gates of the vehicle. 
+### Soldering DIP-14 sockets
+In order the place the logic gates we need to install the ic sockets first. Different types of devices come in different types of physical appearances e.g. **packages**. The logic gates that we use have a are of the DIP (Dual-inline package) kind and have 14 pins. That's why we have to install a DIP-14 socket.
 
-Materials:
+**Materials:**
   * Battle Bit PCB
   * 2 x DIP-14 socket
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115433.jpg?v1)
 
-Steps:
+**Steps:**
   
-  * Place the sockets on the PCB. **Make sure the notch of the socket is facing forwards**
+  * 1: Place the sockets on the PCB. **Make sure the notch of the socket is facing forwards**
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_1154522.jpg?v1)
-  * Solder two diagonal pins of the sockets (E.G. pin 1 and 8)
+  * 2: Solder two diagonal pins of the sockets (E.G. pin 1 and 8)
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115726.jpg?v1)
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115730.jpg?v1)
-  * Check if the socket is laying flat on the PCB
+  * 3: Check if the socket is laying flat on the PCB
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115911.jpg?v1)
-  * Solder all other pins
+  * 4: Solder all other pins
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115951.jpg?v1)
 
 ---
