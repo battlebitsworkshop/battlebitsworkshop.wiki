@@ -160,26 +160,32 @@ In order the place the logic gates we need to install the ic sockets first. Diff
 
 ---
 ### Soldering the pin headers
+**Pinheaders** are often used to make connections between different PCBs or between different parts of a circuit. The pinheaders of the Battle Bit PCB allow you to make connections between the in- and outputs of the logic gates and thus allow you to program the PCB. 
 
-Materials:
+**Materials:**
   * Battle Bit PCB
   * 15 x 6 pin female headers
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_120317.jpg?v1)
 
-Steps:
-  * Place all 15 headers
+**Steps:**
+  * 1: Place all 15 headers
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/boardwitharrows.jpg)
-  * Flip the PCB upside down help of something flat:
+  * 2: Flip the PCB upside down. If you place something flat on top of the PCB and press it down while you flip the PCB upside down the headers won't fall out
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121017.jpg?v1)
-  * Solder one pin of each header
+  * 3: Solder one pin of each header
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121101.jpg?v1)
-  * Check if all headers are perpendicular to the pcb
+  * 4: Check if all headers are perpendicular to the PCB
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121300.jpg?v1)
-  * Solder all other pins
+  * 5: Solder all other pins
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121324.jpg?v1)
 
 
-Your board should now look like:
+  * 6: Now the board should look like this:
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121708.jpg?v3)
 
