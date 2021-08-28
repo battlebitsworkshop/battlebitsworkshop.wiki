@@ -41,7 +41,6 @@
 **Steps:**
   * 1: Take the white wire and cut in to four equal pieces
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124223.jpg?v1)
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124302.jpg?v2)
   * 2: Use pliers to strip 2 mm of the wires and solder them as shown
 
