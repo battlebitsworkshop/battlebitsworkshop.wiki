@@ -71,13 +71,14 @@ This is a detailed manual for assembling the Battle Bit. If something is unclear
 
 Materials:
   * Battle Bit PCB
-  * 8 x LDRs
+  * 8 x LDR
 <!-- IMG_0031 -->
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/ldrandboard.jpg?v1)
 
 Steps:
 * Bend the legs of four of the LDRs. LDRs don't have a polarity so it doesn't matter which way you bend them.
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/ldr.jpg?v1)
 * Place the LDRs in de following way:
 <!-- ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_113542.jpg?v1) -->
