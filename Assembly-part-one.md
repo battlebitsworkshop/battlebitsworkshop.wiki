@@ -88,7 +88,7 @@ This is a detailed manual for assembling the Battle Bit. If something is unclear
 * 3: Solder one of the legs of each LDR
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_112047.jpg?v1)
-* 4: Check if the LDRs are laying flat on the pcb
+* 4: Flip the PCB over and check if the LDRs are flat on the pcb (if there is a gab you can reheat the solder joint and push the LDR through the holes a bit more
 * 5: Solder the other legs
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_112128.jpg?v1) 
