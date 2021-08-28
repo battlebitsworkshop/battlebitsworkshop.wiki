@@ -2,7 +2,7 @@
     - [Preparation of Wheel Base](#preperation-of-wheel-base)
     - [Preparation of motors](#preparation-of-motors)
     - [Attach motors to Wheel Base](#attach-motors-to-wheelbase)
-    - [Assemble wheels and attach to Wheel Base](#assemble-wheels-and-attach-to-wheelbase)
+    - [Assemble the wheels and attach the to the Wheel Base](#assemble-the-wheels-and-attach-them-to-the-Wheel-Base)
     - [Assemble Wheel Base to PCB](#assemble-wheelbase-to-circuitboard)
 - [🥳](#)
 
@@ -74,7 +74,7 @@
 
 ---
 
-### Assemble wheels and attach to Wheel Base
+### Assemble the wheels and attach them to the Wheel Base
 
 **Materials:**
   1 x Prepared Wheel Base with motors
