@@ -1,5 +1,5 @@
   - [Step-by-step guide:](#step-by-step-guide)
-    - [Preparation of the Wheel Base](#preperation-of-the-Wheel-Base)
+    - [Preparation of the Wheel Base](#preparation-of-the-Wheel-Base)
     - [Preparation of the motors](#preparation-of-the-motors)
     - [Attach motors to the Wheel Base](#attach-motors-to-Wheel-Base)
     - [Assemble the wheels and attach the to the Wheel Base](#assemble-the-wheels-and-attach-them-to-the-Wheel-Base)
