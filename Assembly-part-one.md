@@ -143,7 +143,7 @@ In order the place the logic gates we need to install the ic sockets first. Diff
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115433.jpg?v1)
 
 **Steps:**
-  
+
   * 1: Place the sockets on the PCB. **Make sure the notch of the socket is facing forwards**
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_1154522.jpg?v1)
@@ -184,7 +184,6 @@ In order the place the logic gates we need to install the ic sockets first. Diff
   * 5: Solder all other pins
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121324.jpg?v1)
-
   * 6: Now the board should look like this:
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121708.jpg?v3)
