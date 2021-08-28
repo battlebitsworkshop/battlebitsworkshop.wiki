@@ -287,7 +287,7 @@ The logic gates are the brains of the Battle Bit. In the kit you will find three
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123642.jpg?v2)
   * 4: If everything is working properly, depending on your logic gates either all or half of the small LEDS should light up: **If nothing happens or if the magic blue smoke is escaping from the components something went horribly wrong** 
 
-  * 5: If the PCB is working properly you can call yourself an expert and maybe help some of your fellow students that have difficulty. 
+  * 5: If the PCB is working properly you can call yourself an expert and maybe help some of your fellow students that have difficulty
 
 ---
 
