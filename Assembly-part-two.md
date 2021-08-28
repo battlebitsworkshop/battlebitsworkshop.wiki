@@ -135,10 +135,9 @@
   * 6: Trim the ends of the wires down
 
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131406.jpg)
-
   * 7: Connect the 9V battery and put it in the battery holder
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131526.jpg)
 
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131526.jpg)
   * 8: Place a marker of pen in the hole and screw in the 18mm bolt to hold it in place
 
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131616(0).jpg)
