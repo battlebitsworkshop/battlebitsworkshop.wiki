@@ -111,7 +111,7 @@ Light Emitting Diodes are a type of diode that emit light when a current is pass
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114100.jpg?v1)
 
 **Steps:**
-  * 1: Bend the legs of the LEDs, 4 with the cathode and 4 with the anode on the right
+  * 1: Bend the legs of the LEDs, 4 with the **cathode** and 4 with the **anode** on the right
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114356.jpg?v1)
   * 2: Place the LEDs on the PCB as shown on the picture. **Make sure the polarity is correct!** 
