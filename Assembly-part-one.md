@@ -245,24 +245,26 @@ In order the place the logic gates we need to install the ic sockets first. Diff
 
 ### Placing the logic gates
 
-The pins of the logic gates are not at 90 degrees, so we have to bend them a little bit
+The logic gates are the brains of the Battle Bit. In the kit you will find three different logic gates. All the logic gates have their own name E.G. SN74HCT08N. To find out what kind of logic gate you have you can refer to the **7400 series logic gate and truth tables** page. On that page you can also find out more about the logic gates and check out the **datasheets**.
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123236.jpg?v1)
 
-Materials:
+**Materials:**
 * Battle Bit PCB
 * 3 x Logic gates (AND, OR, NOT)
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122619.jpg?v1)
 
-Steps:
+**Steps:**
   * Use a flat surface to bend the legs of the logic gates in a 90 degree angle
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122653.jpg?v1)
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123103.jpg?v1)
 
-  * Carefully push the logic gate into the socket. Make sure all legs are in the correct holes!
+  * Carefully push the logic gate into the socket. **Make sure the notch of the IC is facing forwards, also make sure all legs are in the correct holes!**
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123413.jpg?v1)
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/IC-gif.gif)
-
 
 ### First time powering the circuit
 
