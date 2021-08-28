@@ -147,7 +147,7 @@ In order the place the logic gates we need to install the ic sockets first. Diff
   * 1: Place the sockets on the PCB. **Make sure the notch of the socket is facing forwards**
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_1154522.jpg?v1)
-  * 2: Solder two diagonal pins of the sockets (E.G. pin 1 and 8)
+  * 2: Solder two diagonal pins of the sockets (e.g. pin 1 and 8)
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115726.jpg?v1)
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115730.jpg?v1)
@@ -245,7 +245,7 @@ In order the place the logic gates we need to install the ic sockets first. Diff
 
 ### Placing the logic gates
 
-The logic gates are the brains of the Battle Bit. In the kit you will find three different logic gates. All the logic gates have their own name E.G. SN74HCT08N. To find out what kind of logic gate you have you can refer to the **7400 series logic gate and truth tables** page. On that page you can also find out more about the logic gates and check out the **datasheets**.
+The logic gates are the brains of the Battle Bit. In the kit you will find three different logic gates. All the logic gates have their own name e.g. SN74HCT08N. To find out what kind of logic gate you have you can refer to the **7400 series logic gate and truth tables** page. On that page you can also find out more about the logic gates and check out the **datasheets**.
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123236.jpg?v1)
 
