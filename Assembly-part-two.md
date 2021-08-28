@@ -62,9 +62,9 @@
 
 **Materials:**
 
-  1 x Wheel Base
-  2 x Motors
-  4 x 30 mm bolts
+  * 1 x Wheel Base
+  * 2 x Motors
+  * 4 x 30 mm bolts
 
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130259.jpg)
 
@@ -80,12 +80,12 @@
 
 ### Assemble wheels and attach to wheelbase
 
-Materials:
+**Materials:**
   1 x Prepared wheelbase with motors
   2 x 50mm o-ring
   2 x Wheels 
 
-Steps:
+**Steps:**
 
   * Push the wheels on to the motor shafts
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123808.jpg?v1)
