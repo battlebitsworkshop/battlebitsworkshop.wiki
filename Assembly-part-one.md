@@ -284,6 +284,7 @@ The logic gates are the brains of the Battle Bit. In the kit you will find three
   * 3: You can now flick the on/off switch to "1"
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123621.jpg?v2)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123642.jpg?v2)
   * 4: If everything is working properly, depending on your logic gates either all or half of the small LEDS should light up: **If nothing happens or if the magic blue smoke is escaping from the components something went horribly wrong** 
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123642.jpg?v2)
+
