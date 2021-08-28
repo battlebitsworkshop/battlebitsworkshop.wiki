@@ -67,7 +67,7 @@
 
 This is a detailed manual for assembling the Battle Bit. If something is unclear, feel free to ask Ibo or Jelle!
 
-### 1. Soldering the Light Dependant Resistors (LDRs / Photoresistors)
+### Soldering the Light Dependant Resistors (LDRs / Photoresistors)
 A Light Depentent Resistor is a kind of variable resistor. The resistance of this device changes with the amount of light that hits it. The LDR that is supplied in the kit is the 5528 LDR. It has a negative resistance coëfficiënt meaning the resistance **decreases** when the amount of light **increases**
 
 **Materials:**
