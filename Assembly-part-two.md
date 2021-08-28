@@ -50,8 +50,8 @@
   * 3: Tin the exposed ends
 
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124440.jpg?v1)
+  * 4: Solder to the motors as shown (wire closest to the edge at the bottom)
 
-  * Solder to the motors as shown (wire closest to the edge at the bottom)
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130035.jpg)
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130106.jpg)
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130214.jpg)
@@ -60,22 +60,23 @@
 
 ### Attach motors to wheelbase
 
-Materials:
+**Materials:**
 
-  1 x Preparated wheelbase
-  2 x Preparated motors
+  1 x Wheel Base
+  2 x Motors
   4 x 30 mm bolts
 
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130259.jpg)
 
-Steps:
+**Steps:**
 
-  * Place the motors and attach them with 30mm bolts. Make sure the motor leads are facing outwards
+  * 1: Place the motors and attach them with 30mm bolts. Make sure the motor leads are facing outwards
 
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130327.jpg)
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130359.jpg)
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130603.jpg?v5)
 
+---
 
 ### Assemble wheels and attach to wheelbase
 
