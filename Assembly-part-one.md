@@ -102,28 +102,33 @@ A Light Depentent Resistor is a kind of variable resistor. The resistance of thi
 
 ### Soldering the eight warm white Light Emitting Diodes (LEDs)
 
-Light Emitting Diodes are a type of diode that emit light when a current is passed through the device. In contrast to incandescent light sources the resistance of a LED **decreased** when the temperature **increases**. To use a LED we either need to use a constant current source or we need to place a resistor in series with the LED.
+Light Emitting Diodes are a type of diode that emit light when a current is passed through the device. In contrast to incandescent light sources the resistance of a LED **decreased** when the temperature **increases**. To use a LED we either need to use a constant current source or we need to place a resistor in series with the LED. We also need to consider that a LED has a **polarity**. The longest leg of the LED is the **anode**, meaning that it should be connected to the **positive** side of the circuit. The shortest leg of the LED is the **cathode** and needs to be connected to the **negative** side of the circuit. 
 
-Materials:
+**Materials:**
   * Battle Bit PCB
   * 8 x LED
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114100.jpg?v1)
 
-Steps:
-  * Bend the legs of the LEDs, 4 with the cathode and 4 with the anode on the right
+**Steps:**
+  * 1: Bend the legs of the LEDs, 4 with the cathode and 4 with the anode on the right
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114356.jpg?v1)
-  * Place the LEDs on the PCB as shown on the picture. **Make sure the polarity is correct!** 
+  * 2: Place the LEDs on the PCB as shown on the picture. **Make sure the polarity is correct!** 
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114742.jpg?v1)
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114829.jpg?v1)
-  * Solder one pin of each LED
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114958.jpg?v1)
-  * Check if the LEDs are laying flat on the PCB and solder the rest of the pins
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115007.jpg?v1)
-  * Trim the legs of the soldered LEDs
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115208.jpg?v2) 
+  * 3: Solder one pin of each LED
 
-Now your board should look like this:
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114958.jpg?v1)
+  * 4: Check if the LEDs are laying flat on the PCB and solder the rest of the pins
+
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115007.jpg?v1)
+  * 5: Trim the legs of the soldered LEDs
+
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115208.jpg?v2) 
+  * 6: Now make sure your board looks like this:
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115257.jpg?v1)
 
 ---
