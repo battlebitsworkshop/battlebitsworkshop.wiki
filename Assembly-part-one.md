@@ -256,15 +256,17 @@ The logic gates are the brains of the Battle Bit. In the kit you will find three
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122619.jpg?v1)
 
 **Steps:**
-  * Use a flat surface to bend the legs of the logic gates in a 90 degree angle
+  * 1: Use a flat surface to bend the legs of the logic gates in a 90 degree angle
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122653.jpg?v1)
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123103.jpg?v1)
 
-  * Carefully push the logic gate into the socket. **Make sure the notch of the IC is facing forwards, also make sure all legs are in the correct holes!**
+  * 2: Carefully push the logic gate into the socket. **Make sure the notch of the IC is facing forwards, also make sure all legs are in the correct holes!**
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123413.jpg?v1)
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/IC-gif.gif)
+
+---
 
 ### First time powering the circuit
 
