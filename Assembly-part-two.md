@@ -77,9 +77,9 @@
 ### Assemble the wheels and attach them to the Wheel Base
 
 **Materials:**
-  1 x Prepared Wheel Base with motors
-  2 x 50mm o-ring
-  2 x Wheels 
+  * 1 x Prepared Wheel Base with motors
+  * 2 x 50mm o-ring
+  * 2 x Wheels 
 
 **Steps:**
 
