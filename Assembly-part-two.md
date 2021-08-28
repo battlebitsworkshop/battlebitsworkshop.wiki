@@ -84,8 +84,8 @@
 **Steps:**
 
   * 1: Place the 50mm o-rings on the wheels
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123808.jpg?v1)
 
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123808.jpg?v1)
   * 2: Determine the **top** and **bottom** side of the wheels
 
 **Top:**
@@ -101,7 +101,7 @@
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130720.jpg)
 ---
 
-### Assemble Wheel Base to circuitboard
+### Assemble Wheel Base to the PCB
 
 **Materials:**
 
