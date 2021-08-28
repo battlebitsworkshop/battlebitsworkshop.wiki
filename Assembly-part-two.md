@@ -45,7 +45,6 @@
   * 2: Use pliers to strip 2 mm of the wires and solder them as shown
 
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/strip-tang.gif)
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124408.jpg)
   * 3: Tin the exposed ends
 
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124440.jpg?v1)
