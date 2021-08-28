@@ -1,16 +1,16 @@
 # BattleBitsWorkshop wiki!
 
 - [BattleBitsWorkshop wiki!](#battlebitsworkshop-wiki)
-    - [Contents of the package & tools needed](#contents-of-the-package--tools-needed)
+  - [Contents of the package & tools needed](#contents-of-the-package--tools-needed)
   - [Step-by-step guide:](#step-by-step-guide)
     - [1. Soldering the Light Dependant Resistors (LDRs / Photoresistors)](#1-soldering-the-light-dependant-resistors-ldrs--photoresistors)
-    - [Soldering the eight warm white Light Emitting Diodes (LEDs)](#soldering-the-eight-warm-white-light-emitting-diodes-leds)
-    - [Soldering Dip-14 sockets](#soldering-dip-14-sockets)
-    - [Soldering the pin headers](#soldering-the-pin-headers)
-    - [Soldering On/Off switch](#soldering-onoff-switch)
-    - [9v battery connector](#9v-battery-connector)
-    - [Placing the logic gates](#placing-the-logic-gates)
-    - [First time powering the circuit](#first-time-powering-the-circuit)
+    - [2. Soldering the eight warm white Light Emitting Diodes (LEDs)](#soldering-the-eight-warm-white-light-emitting-diodes-leds)
+    - [3. Soldering Dip-14 sockets](#soldering-dip-14-sockets)
+    - [4. Soldering the pin headers](#soldering-the-pin-headers)
+    - [5. Soldering On/Off switch](#soldering-onoff-switch)
+    - [6. 9v battery connector](#9v-battery-connector)
+    - [7. Placing the logic gates](#placing-the-logic-gates)
+    - [8. First time powering the circuit](#first-time-powering-the-circuit)
 
 ### Contents of the package & tools needed
 
