@@ -15,6 +15,7 @@
   * 1 x 18mm bolt
 
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124902.jpg)
+
 **Steps:**
 
   * 1: Place the 9 hex nuts in the corresponding holes of the Wheel Base:
