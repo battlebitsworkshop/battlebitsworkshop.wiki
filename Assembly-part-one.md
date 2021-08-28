@@ -21,7 +21,7 @@
 3. 1 x White wire
 4.  2 x 50mm o-ring
 5.  1 x Battle Bit PCB 
-6.  1 x 9V Battery
+6.  1 x 9V battery
 7.  3 x Logic gates (AND, OR, NOT)
 8.  2 x Dip-14 socket
 9.  8 x 5mm warm white LED 
@@ -51,7 +51,7 @@
 
 **Tools you can get from Jelle and Ibo**
 * IC extractor 
-* 9V Battery
+* 9V battery
 * Jumper wires
 * Different logic gates (see "Advanced logic gates" )
 
@@ -270,17 +270,20 @@ The logic gates are the brains of the Battle Bit. In the kit you will find three
 
 ### First time powering the circuit
 
-Materials:
+**Materials:**
 * Battle Bit PCB
-* 1 x 9v Battery
+* 1 x 9v battery
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123449.jpg?v2)
 
-Steps:
-  * **Make sure that the on/off switch is set to "0"**
-  * Connect the 9v Battery
+**Steps:**
+  * 1: **Make sure that the on/off switch is set to "0"**
+  * 2: Connect the 9v battery
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123536.jpg?v1)
-  * You can now flick the on/off switch to "1"
+  * 3: You can now flick the on/off switch to "1"
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123621.jpg?v2)
-  * If everything is working properly, depending on your logic gates either all or half of the small LEDS should light up:
+  * 4: If everything is working properly, depending on your logic gates either all or half of the small LEDS should light up: **If nothing happens or if the magic blue smoke is escaping from the components something went horribly wrong** 
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123642.jpg?v2)
