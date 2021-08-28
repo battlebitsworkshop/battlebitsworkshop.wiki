@@ -1,31 +1,33 @@
   - [Step-by-step guide:](#step-by-step-guide)
-    - [Preperation of Wheel Base](#preperation-of-wheel-base)
+    - [Preparation of Wheel Base](#preperation-of-wheel-base)
     - [Preparation of motors](#preparation-of-motors)
-    - [Attach motors to wheelbase](#attach-motors-to-wheelbase)
-    - [Assemble wheels and attach to wheelbase](#assemble-wheels-and-attach-to-wheelbase)
-    - [Assemble wheelbase to circuitboard](#assemble-wheelbase-to-circuitboard)
+    - [Attach motors to Wheel Base](#attach-motors-to-wheelbase)
+    - [Assemble wheels and attach to Wheel Base](#assemble-wheels-and-attach-to-wheelbase)
+    - [Assemble Wheel Base to PCB](#assemble-wheelbase-to-circuitboard)
 - [🥳](#)
 
-### Preperation of Wheel Base
+### Preparation of Wheel Base
 
-Materials:
+**Materials:**
 
-  * Wheelbase
-  * 9 x Hex nuts
+  * Wheel base
+  * 9 x hex nuts
   * 1 x 18mm bolt
 
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124902.jpg)
 
-Steps:
+**Steps:**
 
-  * Place the 9 hex nuts in the corresponding holes of the wheel base:
+  * 1: Place the 9 hex nuts in the corresponding holes of the Wheel Base:
+
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/bolt-push.gif)
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_125020.jpg)
-  * For the hex nut in the pen hole, push it in the hole on the inside and attach with the 18mm bolt
+  * 2: Place the 18mm bolt in the hole. If you have trouble placing the hex nut inside the tube you can also thread in on the bold and **draw** it in the hole
+
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_125251.jpg)
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_125319.jpg)
 
-
+---
 ### Preparation of motors
 
 Materials:
