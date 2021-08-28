@@ -58,7 +58,7 @@
 
 ---
 
-### Attach motors to wheelbase
+### Attach motors to Wheel Base
 
 **Materials:**
 
@@ -78,49 +78,53 @@
 
 ---
 
-### Assemble wheels and attach to wheelbase
+### Assemble wheels and attach to Wheel Base
 
 **Materials:**
-  1 x Prepared wheelbase with motors
+  1 x Prepared Wheel Base with motors
   2 x 50mm o-ring
   2 x Wheels 
 
 **Steps:**
 
-  * Push the wheels on to the motor shafts
+  * 1: Place the 50mm o-rings on the wheels
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123808.jpg?v1)
 
-  * The wheels have a top and a bottom side
+  * 2: Determine the **top** and **bottom** side of the wheels
 
-Top:
+**Top:**
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123856.jpg)
-Bottom:
+**Bottom:**
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123901.jpg)
 
-The bottom is more flat than the top.
+  * 3: Push the wheel on to the motorshaft with the topside facing towards the motor
 
-  * Push the wheel on to the motor with the top side facing the motor:
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130641.jpg)
-  * There should be a little gap between the motor and the wheel:
+  * 4: Leave a little gap between the motor and the wheel
+
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130720.jpg)
+---
 
-### Assemble wheelbase to circuitboard
+### Assemble Wheel Base to circuitboard
 
-Materials:
+**Materials:**
 
-  1 x Prepared wheelbase
+  1 x Wheel Base
   1 x Battle Bit PCB
 
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130824.jpg)
 
-Steps:
+**Steps:**
 
-  * Use the switch to turn of the PCB and detach the 9V battery
+  * 1: Use the switch to turn of the PCB and detach the 9V battery
+
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130901.jpg)
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130837.jpg)
-  * Align the nuts with the holes on the PCB as shown:
+  * 2: Align the nuts with the holes on the PCB as shown:
+
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130918.jpg)
-  * Attach with bolts
+  * 3: Attach with bolts
+
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130933.jpg)  
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131059.jpg)
 
