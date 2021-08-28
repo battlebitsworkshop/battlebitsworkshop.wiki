@@ -1,9 +1,9 @@
   - [Step-by-step guide:](#step-by-step-guide)
-    - [Preparation of the Wheel Base](#preparation-of-the-Wheel-Base)
-    - [Preparation of the motors](#preparation-of-the-motors)
-    - [Attach motors to the Wheel Base](#attach-motors-to-Wheel-Base)
-    - [Assemble the wheels and attach the to the Wheel Base](#assemble-the-wheels-and-attach-them-to-the-Wheel-Base)
-    - [Assemble Wheel Base to PCB](#assemble-Wheel-Base-to-the-PCB)
+    - [1: Preparation of the Wheel Base](#preparation-of-the-Wheel-Base)
+    - [2: Preparation of the motors](#preparation-of-the-motors)
+    - [3: Attach motors to the Wheel Base](#attach-motors-to-Wheel-Base)
+    - [4: Assemble the wheels and attach the to the Wheel Base](#assemble-the-wheels-and-attach-them-to-the-Wheel-Base)
+    - [5: Assemble Wheel Base to PCB](#assemble-Wheel-Base-to-the-PCB)
 - [🥳](#)
 
 ### Preparation of the Wheel Base
