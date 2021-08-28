@@ -199,38 +199,45 @@ In order the place the logic gates we need to install the ic sockets first. Diff
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121807.jpg?v2)
 
 **Steps:**
-  1. Place the switch: 
+  * 1: Place the switch: 
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121823.jpg?v1)
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121835.jpg?v1)
+  * 2: Solder the pins on the board
 
-  1. Solder the pins on the board
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121900.jpg?v1)
 
 ---
 
 ### 9v battery connector
 
-Materials:
+**Materials:**
   * Battle Bit PCB
   * 1 x 9v battery connector
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121935.jpg?v2)
 
-Steps:
-  * Bend the cable of the connector as shown on the image
+**Steps:**
+  * 1: Bend the cable of the connector as shown on the image
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122218.jpg?v1)
-  * Cut the wires as shown on the image
+  * 2: Cut the wires as shown on the image
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122232.jpg?v1)
-  * Strip the ends of both wires
+  * 3: Strip the ends of the wires
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122300.jpg?v1)
-  * Apply a little bit of soldering tin on the exposed ends (this process is called tinning)
+  * 4: Apply a little bit of soldering tin on the exposed ends (this process is called tinning)
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122321.jpg?v1)
-  * Push the exposed ends through the holes on the PCB (indicated by 'red wire' and 'black wire' label)
+  * 5: Push the exposed ends through the holes on the PCB (indicated by 'red wire' and 'black wire' label)
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122421.jpg?v1)
-  * Solder the wires to the PCB
+  * 6: Solder the wires to the PCB
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122443.jpg?v1)
 
-Your board should now look like this
+  * 7: Your board should now look like this:
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122459.jpg?v2)
 
