@@ -105,8 +105,8 @@
 
 **Materials:**
 
-  1 x Wheel Base
-  1 x Battle Bit PCB
+  * 1 x Wheel Base
+  * 1 x Battle Bit PCB
 
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130824.jpg)
 
