@@ -86,12 +86,15 @@ This is a detailed manual for assembling the Battle Bit. If something is unclear
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_113131.jpg?v1)
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_113717.jpg?v1)
 * 3: Solder one of the legs of each LDR
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_112047.jpg?v1)
 * 4: Check if the LDRs are laying flat on the pcb
 * 5: Solder the other legs
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_112128.jpg?v1) 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_112518.jpg?v2)
 * 6: Trim the legs of the LDRs
+
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_112303.jpg?v1)
 
 ---
