@@ -48,11 +48,9 @@
   * 3: Tin the exposed ends
 
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124440.jpg?v1)
-  * 4: Solder to the motors as shown (wire closest to the edge at the bottom)
+  * 4: Solder the wires to the motor
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130035.jpg)
 ![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130106.jpg)
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130214.jpg)
 
 ---
 
