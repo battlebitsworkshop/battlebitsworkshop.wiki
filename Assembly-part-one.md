@@ -38,7 +38,7 @@
 <!-- Afbeelding van de onderdelen -->
 <!-- IMG_0024 -->
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/kitje.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/kitje.jpg?v8)
 
 **Tools Needed:**
 
@@ -58,7 +58,7 @@
 <!-- Afbeelding van de tools -->
 <!-- IMG_0029 -->
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/IMG_0029.JPG?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/IMG_0029.JPG?v8)
 
 
 ***
@@ -75,28 +75,28 @@ A Light Depentent Resistor is a kind of variable resistor. The resistance of thi
   * 8 x LDR
 <!-- IMG_0031 -->
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/ldrandboard.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/ldrandboard.jpg?v8)
 
 **Steps:**
 * 1: Bend the legs of four of the LDRs. LDRs don't have a polarity so it doesn't matter which way you bend them.
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/ldr.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/ldr.jpg?v8)
 * 2:  Place the LDRs in de following way:
-<!-- ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_113542.jpg?v1) -->
+<!-- ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_113542.jpg?v8) -->
 <!-- deze foto bewerken -->
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_113131.jpg?v1)
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_113717.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_113131.jpg?v8)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_113717.jpg?v8)
 * 3: Solder one of the legs of each LDR
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_112047.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_112047.jpg?v8)
 * 4: Flip the PCB over and check if the LDRs are flat on the pcb (if there is a gab you can reheat the solder joint and push the LDR through the holes a bit more
 * 5: Solder the other legs
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_112128.jpg?v1) 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_112518.jpg?v2)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_112128.jpg?v8) 
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_112518.jpg?v8)
 * 6: Trim the legs of the LDRs
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_112303.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_112303.jpg?v8)
 
 ---
 
@@ -108,28 +108,28 @@ Light Emitting Diodes are a type of diode that emit light when a current is pass
   * Battle Bit PCB
   * 8 x LED
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114100.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114100.jpg?v8)
 
 **Steps:**
   * 1: Bend the legs of the LEDs, 4 with the **cathode** and 4 with the **anode** on the right
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114356.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114356.jpg?v8)
   * 2: Place the LEDs on the PCB as shown on the picture. **Make sure the polarity is correct!** 
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114742.jpg?v1)
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114829.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114742.jpg?v8)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114829.jpg?v8)
   * 3: Solder one pin of each LED
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114958.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114958.jpg?v8)
   * 4: Check if the LEDs are laying flat on the PCB and solder the rest of the pins
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115007.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115007.jpg?v8)
   * 5: Trim the legs of the soldered LEDs
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115208.jpg?v2) 
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115208.jpg?v8) 
   * 6: Now make sure your board looks like this:
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115257.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115257.jpg?v8)
 
 ---
 
@@ -140,23 +140,23 @@ In order the place the logic gates we need to install the ic sockets first. Diff
   * Battle Bit PCB
   * 2 x DIP-14 socket
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115433.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115433.jpg?v8)
 
 **Steps:**
 
   * 1: Place the sockets on the PCB. **Make sure the notch of the socket is facing forwards**
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_1154522.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_1154522.jpg?v8)
   * 2: Solder two diagonal pins of the sockets (e.g. pin 1 and 8)
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115726.jpg?v1)
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115730.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115726.jpg?v8)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115730.jpg?v8)
   * 3: Check if the socket is laying flat on the PCB
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115911.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115911.jpg?v8)
   * 4: Solder all other pins
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115951.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_115951.jpg?v8)
 
 ---
 ### Soldering the pin headers
@@ -166,27 +166,27 @@ In order the place the logic gates we need to install the ic sockets first. Diff
   * Battle Bit PCB
   * 15 x 6 pin female headers
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_120317.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_120317.jpg?v8)
 
 **Steps:**
   * 1: Place all 15 headers
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/boardwitharrows.jpg)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/boardwitharrows.jpg?v)
   * 2: Flip the PCB upside down. If you place something flat on top of the PCB and press it down while you flip the PCB upside down the headers won't fall out
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121017.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121017.jpg?v8)
   * 3: Solder one pin of each header
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121101.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121101.jpg?v8)
   * 4: Check if all headers are perpendicular to the PCB
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121300.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121300.jpg?v8)
   * 5: Solder all other pins
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121324.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121324.jpg?v8)
   * 6: Now the board should look like this:
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121708.jpg?v3)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121708.jpg?v8)
 
 ---
 
@@ -196,16 +196,16 @@ In order the place the logic gates we need to install the ic sockets first. Diff
   * Battle Bit PCB
   * 1 x On/Off switch
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121807.jpg?v2)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121807.jpg?v8)
 
 **Steps:**
   * 1: Place the switch: 
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121823.jpg?v1)
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121835.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121823.jpg?v8)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121835.jpg?v8)
   * 2: Solder the pins on the board
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121900.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121900.jpg?v8)
 
 ---
 
@@ -215,31 +215,31 @@ In order the place the logic gates we need to install the ic sockets first. Diff
   * Battle Bit PCB
   * 1 x 9v battery connector
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121935.jpg?v2)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_121935.jpg?v8)
 
 **Steps:**
   * 1: Bend the cable of the connector as shown on the image
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122218.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122218.jpg?v8)
   * 2: Cut the wires as shown on the image
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122232.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122232.jpg?v8)
   * 3: Strip the ends of the wires
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122300.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122300.jpg?v8)
   * 4: Apply a little bit of soldering tin on the exposed ends (this process is called tinning)
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122321.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122321.jpg?v8)
   * 5: Push the exposed ends through the holes on the PCB (indicated by 'red wire' and 'black wire' label)
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122421.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122421.jpg?v8)
   * 6: Solder the wires to the PCB
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122443.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122443.jpg?v8)
 
   * 7: Your board should now look like this:
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122459.jpg?v2)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122459.jpg?v8)
 
 ---
 
@@ -247,24 +247,24 @@ In order the place the logic gates we need to install the ic sockets first. Diff
 
 The logic gates are the brains of the Battle Bit. In the kit you will find three different logic gates. All the logic gates have their own name e.g. SN74HCT08N. To find out what kind of logic gate you have you can refer to the **7400 series logic gate and truth tables** page. On that page you can also find out more about the logic gates and check out the **datasheets**.
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123236.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123236.jpg?v8)
 
 **Materials:**
 * Battle Bit PCB
 * 3 x Logic gates (AND, OR, NOT)
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122619.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122619.jpg?v8)
 
 **Steps:**
   * 1: Use a flat surface to bend the legs of the logic gates in a 90 degree angle
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122653.jpg?v1)
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123103.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122653.jpg?v8)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123103.jpg?v8)
 
   * 2: Carefully push the logic gate into the socket. **Make sure the notch of the IC is facing forwards, also make sure all legs are in the correct holes!**
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123413.jpg?v1)
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/IC-gif.gif)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123413.jpg?v8)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/IC-gif.gif?v8)
 
 ---
 
@@ -274,17 +274,17 @@ The logic gates are the brains of the Battle Bit. In the kit you will find three
 * Battle Bit PCB
 * 1 x 9v battery
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123449.jpg?v2)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123449.jpg?v8)
 
 **Steps:**
   * 1: **Make sure that the on/off switch is set to "0"**
   * 2: Connect the 9v battery
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123536.jpg?v1)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123536.jpg?v8)
   * 3: You can now flick the on/off switch to "1"
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123621.jpg?v2)
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123642.jpg?v2)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123621.jpg?v8)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123642.jpg?v8)
   * 4: If everything is working properly, depending on your logic gates either all or half of the small LEDS should light up: **If nothing happens or if the magic blue smoke is escaping from the components something went horribly wrong** 
 
   * 5: If the PCB is working properly you can call yourself an expert and maybe help some of your fellow students that have difficulty
