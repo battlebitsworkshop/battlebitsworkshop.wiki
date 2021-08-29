@@ -1,16 +1,16 @@
 # BattleBitsWorkshop wiki! 
 
 - [BattleBitsWorkshop wiki!](#battlebitsworkshop-wiki)
-  - [Contents of the package & tools needed](#contents-of-the-package--tools-needed)
+    - [Contents of the package & tools needed](#contents-of-the-package--tools-needed)
   - [Step-by-step guide:](#step-by-step-guide)
-    - [1. Soldering the Light Dependant Resistors (LDRs / Photoresistors)](#1-soldering-the-light-dependant-resistors-ldrs--photoresistors)
-    - [2. Soldering the eight warm white Light Emitting Diodes (LEDs)](#soldering-the-eight-warm-white-light-emitting-diodes-leds)
-    - [3. Soldering Dip-14 sockets](#soldering-dip-14-sockets)
-    - [4. Soldering the pin headers](#soldering-the-pin-headers)
-    - [5. Soldering On/Off switch](#soldering-onoff-switch)
-    - [6. 9v battery connector](#9v-battery-connector)
-    - [7. Placing the logic gates](#placing-the-logic-gates)
-    - [8. First time powering the circuit](#first-time-powering-the-circuit)
+    - [Soldering the Light Dependant Resistors (LDRs / Photoresistors)](#soldering-the-light-dependant-resistors-ldrs--photoresistors)
+    - [Soldering the eight warm white Light Emitting Diodes (LEDs)](#soldering-the-eight-warm-white-light-emitting-diodes-leds)
+    - [Soldering DIP-14 sockets](#soldering-dip-14-sockets)
+    - [Soldering the pin headers](#soldering-the-pin-headers)
+    - [Soldering On/Off switch](#soldering-onoff-switch)
+    - [9v battery connector](#9v-battery-connector)
+    - [Placing the logic gates](#placing-the-logic-gates)
+    - [First time powering the circuit](#first-time-powering-the-circuit)
 
 ### Contents of the package & tools needed
 
@@ -247,13 +247,13 @@ In order the place the logic gates we need to install the ic sockets first. Diff
 
 The logic gates are the brains of the Battle Bit. In the kit you will find three different logic gates. All the logic gates have their own name e.g. SN74HCT08N. To find out what kind of logic gate you have you can refer to the **7400 series logic gate and truth tables** page. On that page you can also find out more about the logic gates and check out the **datasheets**.
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123236.jpg?v8)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122619.jpg?v8)
 
 **Materials:**
 * Battle Bit PCB
 * 3 x Logic gates (AND, OR, NOT)
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_122619.jpg?v8)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123236.jpg?v8)
 
 **Steps:**
   * 1: Use a flat surface to bend the legs of the logic gates in a 90 degree angle
