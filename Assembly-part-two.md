@@ -14,19 +14,19 @@
   * 9 x hex nuts
   * 1 x 18mm bolt
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124902.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124902.jpg?v8)
 
 **Steps:**
 
   * 1: Place the 9 hex nuts in the corresponding holes of the Wheel Base
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/bolt-push.gif)
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_125020.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/bolt-push.gif?v8)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_125020.jpg?v8)
 
   * 2: Place the 18mm bolt in the hole. If you have trouble placing the hex nut inside the tube you can also thread in on the bold and **draw** it in the hole
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_125251.jpg)
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_125319.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_125251.jpg?v8)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_125319.jpg?v8)
 
 ---
 ### Preparation of the motors
@@ -36,21 +36,21 @@
   * 1 x White wire
   * 2x Yellow Gear Motors
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_125849.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_125849.jpg?v8)
 
 **Steps:**
   * 1: Take the white wire and cut in to four equal pieces
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124302.jpg?v2)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124302.jpg?v8)
   * 2: Use pliers to strip 2 mm of the wires and solder them as shown
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/strip-tang.gif)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/strip-tang.gif?v8)
   * 3: Tin the exposed ends
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124440.jpg?v1)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124440.jpg?v8)
   * 4: Solder the wires to the motor
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130106.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130106.jpg?v8)
 
 ---
 
@@ -62,15 +62,15 @@
   * 2 x Motors
   * 4 x 30 mm bolts
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130259.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130259.jpg?v8)
 
 **Steps:**
 
   * 1: Place the motors and attach them with 30mm bolts. Make sure the motor leads are facing outwards
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130327.jpg)
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130359.jpg)
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130603.jpg?v5)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130327.jpg?v8)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130359.jpg?v8)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130603.jpg?v8)
 
 ---
 
@@ -85,20 +85,20 @@
 
   * 1: Place the 50mm o-rings on the wheels
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123808.jpg?v1)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123808.jpg?v8)
   * 2: Determine the **top** and **bottom** side of the wheels
 
 **Top:**
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123856.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123856.jpg?v8)
 **Bottom:**
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123901.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_123901.jpg?v8)
 
   * 3: Push the wheel on to the motorshaft with the topside facing towards the motor
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130641.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130641.jpg?v8)
   * 4: Leave a little gap between the motor and the wheel
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130720.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130720.jpg?v8)
 ---
 
 ### Assemble Wheel Base to the PCB
@@ -110,38 +110,38 @@
   * 4 x 10mm bolt
 
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130824.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130824.jpg?v8)
 
 **Steps:**
 
   * 1: Use the switch to turn off the PCB and detach the 9V battery
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130901.jpg)
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130837.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130901.jpg?v8)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130837.jpg?v8)
   * 2: Align the nuts with the holes on the PCB as shown:
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130918.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130918.jpg?v8)
   * 3: Use four 10mm bolts to screw the PCB to the Wheel Base
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130933.jpg)  
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131059.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_130933.jpg?v8)  
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131059.jpg?v8)
   * 4: Put the ends of the white wires in the corresponding holes of the PCB
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131308.jpg)
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131325.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131308.jpg?v8)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131325.jpg?v8)
   * 5: Solder the white wires to the PCB
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131344.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131344.jpg?v8)
   * 6: Trim the ends of the wires down
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131406.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131406.jpg?v8)
   * 7: Connect the 9V battery and put it in the battery holder
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131526.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131526.jpg?v8)
   * 8: Place a marker of pen in the hole and screw in the 18mm bolt to hold it in place
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131616(0).jpg)
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131630.jpg)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131616(0).jpg?v8)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_131630.jpg?v8)
 
 ---
 
