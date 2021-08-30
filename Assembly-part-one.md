@@ -84,7 +84,7 @@ A Light Depentent Resistor is a kind of variable resistor. The resistance of thi
 * 2:  Place the LDRs in de following way:
 <!-- ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_113542.jpg?v8) -->
 <!-- deze foto bewerken -->
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_113131.jpg?v8)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/LDR-orientation.jpg?v8)
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210830_114524.jpg?v8)
 * 3: Solder one of the legs of each LDR
 
