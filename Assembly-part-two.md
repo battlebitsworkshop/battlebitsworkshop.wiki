@@ -14,7 +14,7 @@
   * 9 x hex nuts
   * 1 x 18mm bolt
 
-![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_124902.jpg?v8)
+![](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210830_111959.jpg?v8)
 
 **Steps:**
 
@@ -80,6 +80,8 @@
   * 1 x Prepared Wheel Base with motors
   * 2 x 50mm o-ring
   * 2 x Wheels 
+
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210830_142444.jpg?v8)
 
 **Steps:**
 
