@@ -85,7 +85,7 @@ A Light Depentent Resistor is a kind of variable resistor. The resistance of thi
 <!-- ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_113542.jpg?v8) -->
 <!-- deze foto bewerken -->
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_113131.jpg?v8)
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_113717.jpg?v8)
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210830_114524.jpg?v8)
 * 3: Solder one of the legs of each LDR
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_112047.jpg?v8)
@@ -116,8 +116,9 @@ Light Emitting Diodes are a type of diode that emit light when a current is pass
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114356.jpg?v8)
   * 2: Place the LEDs on the PCB as shown on the picture. **Make sure the polarity is correct!** 
 
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114742.jpg?v8)
-![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114829.jpg?v8)
+<!-- ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114742.jpg?v8) -->
+![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114826.jpg?v8)
+<!-- ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114829.jpg?v8) -->
   * 3: Solder one pin of each LED
 
 ![image](http://iboibelings.nl/BattleBitsWorkshop/second_workshop/selected/20210824_114958.jpg?v8)
